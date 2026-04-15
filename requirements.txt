@@ -1,0 +1,11 @@
+# Core dependencies
+langgraph>=1.0.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+plotly>=5.17.0
+python-dotenv>=1.0.1
+langchain-openai>=0.1.0
+
+# Dev dependencies
+mypy>=1.11.1
+ruff>=0.6.1
